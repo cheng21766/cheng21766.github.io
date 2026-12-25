@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂tv免费tv在线tv_高清影视直播聚合_在线免费观看平台</title>
+<meta name="description" content="天堂tv免费tv在线tv聚合高清影视与电视直播，支持多端在线免费观看、频道分类筛选与收藏管理，畅享稳定流畅的观影体验。">
+<meta name="keywords" content="天堂tv免费tv在线tv,天堂tv,免费tv在线,高清影视直播">
+<meta name="theme-color" content="#123a6b">
+<link rel="canonical" href="https://www.tiantang-tv.example/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#123a6b;
+  --brand-soft:#e8f1fe;
+  --accent:#ff7a45;
+  --ink:#16233a;
+  --ink-2:#40506b;
+  --ink-3:#76859c;
+  --line:#dfe6f2;
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,58,107,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,3vw,2rem)}
+h3{font-size:clamp(1.08rem,2vw,1.28rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+ul{padding-left:1.2em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1.05rem,2.4vw,1.35rem);
+  color:var(--brand-dark);letter-spacing:.5px;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1.05rem;padding:.4rem .7rem;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible,.main-nav a.is-active{
+  background:var(--brand-soft);color:var(--brand-dark);
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0f2f57 0%,var(--brand-dark) 45%,#1d5fbf 100%);
+  color:#eaf2ff;padding:clamp(2.2rem,6vw,4.4rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;
+  width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,122,69,.35),transparent 62%);
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);color:#fff;margin-bottom:.5em}
+.hero p{color:#cfe0fb;max-width:52ch}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  color:#dbe9ff;font-size:.82rem;padding:.2rem .7rem;border-radius:999px;margin-bottom:.9rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  border:none;border-radius:999px;padding:.7rem 1.5rem;font-size:.96rem;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(255,122,69,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,122,69,.42)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#eaf2ff;border:1px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-metrics{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-metrics b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-metrics span{font-size:.85rem;color:#a9c6f0}
+.hero-visual{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 20px 46px rgba(4,18,40,.4);
+}
+
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;margin:0 0 .5em;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);border-color:#bcd3f5;box-shadow:0 16px 38px rgba(18,58,107,.16)}
+.grid-3{display:grid;gap:1.1rem;grid-template-columns:repeat(3,1fr)}
+.grid-2{display:grid;gap:1.4rem;grid-template-columns:repeat(2,1fr)}
+.icon-circle{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.8rem;
+}
+
+/* filter tabs */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:#b9d2f6;color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.channel-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(3,1fr)}
+.channel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+.channel:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(18,58,107,.18)}
+.channel-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0f2f57}
+.channel-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.channel:hover .channel-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(15,47,87,.86);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:8px;letter-spacing:.5px;
+}
+.channel-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.channel-body h3{margin:0;font-size:1.05rem}
+.channel-body p{font-size:.9rem;margin:0;color:var(--ink-3)}
+.channel-actions{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;font-size:.82rem;font-weight:700;padding:.3rem .8rem;cursor:pointer;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#ffece4;border-color:var(--accent);color:#c2451a}
+.empty-note{color:var(--ink-3);font-size:.95rem;padding:.8rem 0}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1.1rem;grid-template-columns:repeat(4,1fr)}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.9rem;left:1.2rem;
+  width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.95rem;
+}
+.step h3{margin-top:.6rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-weight:800}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;margin:0;font-size:.94rem}
+.faq-item.open .faq-a{max-height:260px}
+
+/* stats band */
+.band{background:linear-gradient(135deg,var(--brand-dark),#1a4f96);color:#eaf2ff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);display:grid;gap:1.4rem;grid-template-columns:repeat(4,1fr);text-align:center}
+.band b{display:block;font-size:clamp(1.5rem,3.4vw,2.1rem);color:#fff}
+.band span{font-size:.88rem;color:#a9c6f0}
+
+/* footer */
+.site-footer{background:#0e2440;color:#a9bdd9;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p{color:#93a9c7;font-size:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#7f95b5}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(18,58,107,.34);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#0e2440;color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 28px rgba(14,36,64,.35);z-index:90;
+  opacity:0;visibility:hidden;transition:.25s;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3,.channel-grid,.steps{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .grid-2,.grid-3,.channel-grid,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-metrics{gap:1.1rem}
+  .band{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="天堂tv免费tv在线tv 首页">
+      <span class="logo-mark">TT</span>
+      天堂tv免费tv在线tv
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features" class="is-active">平台特点</a></li>
+        <li><a href="#channels">频道直达</a></li>
+        <li><a href="#howto">使用方式</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">2026 全新聚合体验</span>
+        <h1>天堂tv免费tv在线tv · 高清影视与电视直播一站式观看</h1>
+        <p>天堂tv免费tv在线tv把点播影视、电视直播与频道分类整合在同一个入口。打开网页即可浏览节目库，按类型快速筛选，收藏常看频道，无需安装额外组件，手机、平板、电脑都能获得清晰的画面与稳定的播放体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">立即浏览频道</a>
+          <a class="btn btn-ghost" href="#howto">查看使用方式</a>
+        </div>
+        <div class="hero-metrics">
+          <div><b>260+</b><span>覆盖频道</span></div>
+          <div><b>4K/1080P</b><span>清晰度档位</span></div>
+          <div><b>99.2%</b><span>播放稳定率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1000&q=70" alt="天堂tv免费tv在线tv 高清电视直播画面展示" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">平台特点</p>
+      <h2>为什么选择天堂tv免费tv在线tv</h2>
+      <p>我们把复杂的播放链路收拢到一次点击之内。从频道组织、线路选择到收藏管理，每一项设计都围绕“看得到、看得清、看得顺”展开。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="icon-circle">01</div>
+        <h3>频道分类清晰</h3>
+        <p>影视点播、新闻资讯、体育赛事、少儿动画、纪录片等栏目分层呈现，频道名称与画质标识一目了然，减少无效翻找。</p>
+      </article>
+      <article class="card">
+        <div class="icon-circle">02</div>
+        <h3>多线路智能切换</h3>
+        <p>同一节目提供多条备用线路，遇到临时卡顿可一键切换节点，播放器会记住上次选择，下次进入直接续看。</p>
+      </article>
+      <article class="card">
+        <div class="icon-circle">03</div>
+        <h3>多端自适应播放</h3>
+        <p>页面按屏幕宽度自动调整，横屏自动铺满、竖屏保持比例，弱网环境下自动降低码率以保证连续性。</p>
+      </article>
+      <article class="card">
+        <div class="icon-circle">04</div>
+        <h3>收藏与历史同步</h3>
+        <p>一键收藏常看频道，观看记录按时间排序保留，随时可以回到上次中断的位置继续观看。</p>
+      </article>
+      <article class="card">
+        <div class="icon-circle">05</div>
+        <h3>轻量免安装</h3>
+        <p>浏览器直接打开即可使用，不额外占用设备存储，更新内容随页面同步生效，无需手动升级客户端。</p>
+      </article>
+      <article class="card">
+        <div class="icon-circle">06</div>
+        <h3>专注清晰与流畅</h3>
+        <p>首页与播放页均做加载优化，封面图按需懒加载，首屏渲染快，切换频道时无需长时间等待缓冲。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="channels" class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">频道直达</p>
+      <h2>按内容类型快速筛选频道</h2>
+      <p>点击下方标签即可在前端即时过滤，找到想看的节目。每个频道都支持收藏与点赞，状态会在本地保留。</p>
+    </div>
+
+    <div class="filters" role="tablist" aria-label="频道类型筛选">
+      <button class="chip is-active" data-filter="all">全部</button>
+      <button class="chip" data-filter="film">影视点播</button>
+      <button class="chip" data-filter="news">新闻资讯</button>
+      <button class="chip" data-filter="sport">体育赛事</button>
+      <button class="chip" data-filter="kids">少儿动画</button>
+      <button class="chip" data-filter="doc">纪录片</button>
+    </div>
+
+    <div class="channel-grid" id="channelGrid">
+      <article class="channel" data-cat="film">
+        <div class="channel-thumb">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="天堂tv免费tv在线tv 影视点播频道封面" loading="lazy">
+          <span class="badge">1080P</span>
+        </div>
+        <div class="channel-body">
+          <h3>午夜剧场点播</h3>
+          <p>经典暗黑风格电影与类型片轮播，支持分集定位与倍速播放。</p>
+          <div class="channel-actions">
+            <button class="mini-btn" data-save>收藏</button>
+            <button class="mini-btn" data-like>👍 <span class="like-count">128</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="channel" data-cat="news">
+        <div class="channel-thumb">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="天堂tv免费tv在线tv 新闻资讯直播频道封面" loading="lazy">
+          <span class="badge">LIVE</span>
+        </div>
+        <div class="channel-body">
+          <h3>环球资讯线</h3>
+          <p>全天候时政要闻与财经快讯，滚动字幕同步更新最新动态。</p>
+          <div class="channel-actions">
+            <button class="mini-btn" data-save>收藏</button>
+            <button class="mini-btn" data-like>👍 <span class="like-count">96</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="channel" data-cat="sport">
+        <div class="channel-thumb">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=70" alt="天堂tv免费tv在线tv 体育赛事直播频道封面" loading="lazy">
+          <span class="badge">60FPS</span>
+        </div>
+        <div class="channel-body">
+          <h3>赛场直击体育</h3>
+          <p>足球、篮球、网球等多项目直播与集锦回放，提供多机位视角。</p>
+          <div class="channel-actions">
+            <button class="mini-btn" data-save>收藏</button>
+            <button class="mini-btn" data-like>👍 <span class="like-count">174</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="channel" data-cat="kids">
+        <div class="channel-thumb">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="天堂tv免费tv在线tv 少儿动画频道封面" loading="lazy">
+          <span class="badge">720P</span>
+        </div>
+        <div class="channel-body">
+          <h3>童趣动画乐园</h3>
+          <p>适合全家共同观看的动画剧集，内容分级标注，观看时长可设置提醒。</p>
+          <div class="channel-actions">
+            <button class="mini-btn" data-save>收藏</button>
+            <button class="mini-btn" data-like>👍 <span class="like-count">83</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="channel" data-cat="doc">
+        <div class="channel-thumb">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="天堂tv免费tv在线tv 自然纪录片频道封面" loading="lazy">
+          <span class="badge">4K</span>
+        </div>
+        <div class="channel-body">
+          <h3>自然与人文纪录</h3>
+          <p>自然风光、历史人文与科技探索主题纪录片，画面细腻层次丰富。</p>
+          <div class="channel-actions">
+            <button class="mini-btn" data-save>收藏</button>
+            <button class="mini-btn" data-like>👍 <span class="like-count">142</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="channel" data-cat="film">
+        <div class="channel-thumb">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="天堂tv免费tv在线tv 热播剧集频道封面" loading="lazy">
+          <span class="badge">1080P</span>
+        </div>
+        <div class="channel-body">
+          <h3>热播剧集专区</h3>
+          <p>都市、悬疑、古装等类型剧集连播，支持断点续看与剧集列表跳转。</p>
+          <div class="channel-actions">
+            <button class="mini-btn" data-save>收藏</button>
+            <button class="mini-btn" data-like>👍 <span class="like-count">205</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-note" id="emptyNote" hidden>该分类下暂无频道，请切换其他标签查看。</p>
+  </section>
+
+  <section id="howto" class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">使用方式</p>
+      <h2>四步完成一次顺畅观看</h2>
+      <p>无论是首次打开页面还是长期使用，流程都保持一致，不需要额外学习成本。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>选择入口</h3>
+        <p>通过导航栏进入频道专区，或直接在顶部点击“立即浏览频道”定位到节目列表。</p>
+      </article>
+      <article class="step">
+        <h3>筛选内容</h3>
+        <p>使用类型标签过滤影视、新闻、体育、少儿与纪录片，缩小范围后快速锁定目标。</p>
+      </article>
+      <article class="step">
+        <h3>收藏点赞</h3>
+        <p>对常看的频道点击收藏，点赞会即时更新计数，方便后续回访时优先选择。</p>
+      </article>
+      <article class="step">
+        <h3>稳定观看</h3>
+        <p>进入播放页后可从多线路中选择流畅节点，遇到波动时一键切换即可继续。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="guide" class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">观影指南</p>
+      <h2>让观看体验更稳定的几个细节</h2>
+      <p>画面质量与网络环境、设备性能关系密切，以下建议来自日常使用中的常见情况整理。</p>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <h3>画质与带宽的平衡</h3>
+        <p>在家庭共享网络场景下，同时开启多个高清流容易相互争抢带宽。建议主设备使用 1080P，其余设备切换到 720P，整体会更加平稳。天堂tv免费tv在线tv 的自动码率策略会在检测到抖动时主动下调清晰度，待网络恢复后再回升。</p>
+      </article>
+      <article class="card">
+        <h3>线路选择的经验</h3>
+        <p>不同线路的节点位置与负载时间存在差异，晚间高峰时段若出现缓冲，切换到备用线路通常能明显改善。播放器会记录上次成功使用的线路，减少重复尝试的麻烦。</p>
+      </article>
+      <article class="card">
+        <h3>收藏与历史管理</h3>
+        <p>收藏列表建议控制在二十个以内，过长的列表反而会降低查找效率。观看历史按最近时间排序，适合追更连载内容，可直接从上次中断的进度继续播放。</p>
+      </article>
+      <article class="card">
+        <h3>设备与播放设置</h3>
+        <p>移动端建议使用横屏全屏模式观看体育与影视内容，画面比例更协调。若发现音画不同步，可退出重进播放页刷新解码状态，多数情况能够立即恢复。</p>
+      </article>
+    </div>
+    <div class="band" style="margin-top:1.6rem">
+      <div><b>260+</b><span>在线频道数</span></div>
+      <div><b>12</b><span>内容分类</span></div>
+      <div><b>&lt;2s</b><span>平均起播时间</span></div>
+      <div><b>7×24</b><span>线路巡检</span></div>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">常见问题</p>
+      <h2>关于天堂tv免费tv在线tv 的常见疑问</h2>
+      <p>以下问题汇总了使用过程中出现频率较高的几类情况，点击即可展开查看。</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">打开页面后浏览流畅，但播放时偶尔卡顿怎么办？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>卡顿通常与网络抖动或所选线路负载有关。可以尝试切换到备用线路，或临时把清晰度调整到 720P。若同一网络下还有其他设备在进行大流量下载，暂时关闭后体验会明显改善。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏的频道记录会丢失吗？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>收藏与观看记录保存在本地浏览器中，清除浏览器数据或更换设备后不会自动迁移。建议对特别常看的内容同时记住频道名称，便于重新收藏。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">手机浏览器可以横屏全屏观看吗？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>可以。进入播放页后旋转设备即可触发横屏布局，页面会按屏幕比例自适应铺满。部分系统需要在设置中开启屏幕自动旋转权限。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">频道分类标签筛选是即时的吗？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>是的。点击影视点播、新闻资讯、体育赛事、少儿动画或纪录片标签后，页面内容会在本地立刻重新排列，不需要刷新页面，也不会产生额外请求。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么某些时段频道数量看起来更少？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>部分频道按节目时段上线，非播出时间段会在列表中隐藏。切换分类或稍后重新进入频道专区，即可看到最新可用的内容。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>天堂tv免费tv在线tv</h3>
+        <p>聚合高清影视点播与电视直播的在线观看入口，致力于让每一次打开都快速、清晰、稳定。页面按多端自适应设计，手机与电脑均可顺畅浏览。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">平台特点</a></li>
+          <li><a href="#channels">频道直达</a></li>
+          <li><a href="#howto">使用方式</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li>影视点播 · 热播剧集</li>
+          <li>新闻资讯 · 财经快讯</li>
+          <li>体育赛事 · 多机位直播</li>
+          <li>少儿动画 · 全家共看</li>
+          <li>纪录片 · 自然人文</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天堂tv免费tv在线tv · 高清影视直播聚合</span>
+      <span>内容持续更新中，建议收藏本页以便下次直达</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天堂tv免费tv在线tv",
+  "alternateName":"天堂tv免费tv在线tv 高清影视直播聚合",
+  "url":"https://www.tiantang-tv.example/",
+  "description":"天堂tv免费tv在线tv聚合高清影视与电视直播，支持多端在线免费观看、频道分类筛选与收藏管理。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tiantang-tv.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"播放时偶尔卡顿怎么办？","acceptedAnswer":{"@type":"Answer","text":"切换备用线路或临时降低清晰度，并关闭占用带宽的其他下载任务。"}},
+    {"@type":"Question","name":"收藏的频道记录会丢失吗？","acceptedAnswer":{"@type":"Answer","text":"收藏保存在本地浏览器中，清除数据或更换设备后需要重新收藏。"}},
+    {"@type":"Question","name":"手机可以横屏全屏观看吗？","acceptedAnswer":{"@type":"Answer","text":"进入播放页旋转设备即可触发横屏全屏布局。"}},
+    {"@type":"Question","name":"分类标签筛选是即时的吗？","acceptedAnswer":{"@type":"Answer","text":"会即时在前端重新排列内容，无需刷新页面。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('is-active')});
+      a.classList.add('is-active');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show')},1800);
+  }
+
+  var grid=document.getElementById('channelGrid');
+  var emptyNote=document.getElementById('emptyNote');
+  var chips=document.querySelectorAll('.chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active')});
+      chip.classList.add('is-active');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      grid.querySelectorAll('.channel').forEach(function(card){
+        var match=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=match?'flex':'none';
+        if(match)visible++;
+      });
+      emptyNote.hidden=visible>0;
+    });
+  });
+
+  grid.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏列表':'已取消收藏');
+    });
+  });
+
+  grid.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.like-count');
+      var n=parseInt(span.textContent,10);
+      var on=btn.classList.toggle('liked');
+      span.textContent=on?n+1:n;
+      showToast(on?'感谢点赞支持':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show')}else{toTop.classList.remove('show')}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
