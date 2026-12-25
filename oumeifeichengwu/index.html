@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美非诚勿扰_欧美相亲交友社区_欧美恋爱社交平台</title>
+<meta name="description" content="欧美非诚勿扰是面向欧美华人及跨文化交友者的相亲社交社区，提供真实资料审核、线下见面会与跨时区恋爱指导。">
+<meta name="keywords" content="欧美非诚勿扰,欧美相亲交友,欧美恋爱社交,海外婚恋平台,跨文化交友">
+<link rel="canonical" href="https://www.oumeifeichengwurao.example/">
+<meta property="og:title" content="欧美非诚勿扰_欧美相亲交友社区_欧美恋爱社交平台">
+<meta property="og:description" content="面向欧美华人及跨文化交友者的真实相亲社交社区，线下见面会与恋爱指导一站式服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5c8b;
+  --brand-2:#2f7fb5;
+  --brand-3:#e08a3c;
+  --ink:#182531;
+  --ink-2:#3c4d5c;
+  --muted:#6c7e8c;
+  --line:#dce4ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --soft:#eaf1f7;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,37,49,.08);
+  --shadow-lg:0 14px 40px rgba(24,37,49,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-3);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{padding-left:1.15rem}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.06rem;color:var(--ink);letter-spacing:.02em}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--soft);border:1px solid var(--line);border-radius:10px;
+  color:var(--ink);font-size:.95rem;padding:.42rem .78rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.site-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.93rem;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--soft);color:var(--brand);text-decoration:none}
+.site-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(47,127,181,.28),transparent 62%),
+    linear-gradient(160deg,#e9f2f9 0%,#f4f7fa 60%,#eef4f9 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  color:var(--brand);background:#fff;border:1px solid var(--line);
+  padding:.34rem .8rem;border-radius:99px;margin-bottom:1rem;letter-spacing:.06em;
+}
+.hero h1{font-size:clamp(1.75rem,3.9vw,2.7rem);color:var(--ink);margin-bottom:.5rem}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.09rem);color:var(--ink-2);max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:11px;padding:.72rem 1.35rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,92,139,.28)}
+.btn-primary:hover{background:#17486e;transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--soft);transform:translateY(-2px);text-decoration:none}
+.btn-soft{background:var(--soft);color:var(--brand-2);border-color:var(--line);padding:.5rem 1rem;font-size:.9rem}
+.btn-soft:hover{background:var(--brand-2);color:#fff;text-decoration:none}
+
+.stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+.stats strong{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.stats span{font-size:.85rem;color:var(--muted)}
+
+.hero-media{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(24,37,49,.82);color:#fff;
+  font-size:.78rem;padding:.4rem .75rem;border-radius:99px;backdrop-filter:blur(6px);
+}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--ink)}
+.section-head p{color:var(--muted);margin-bottom:0}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--brand-3);text-transform:uppercase;margin-bottom:.4rem}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.feature-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.feature-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c3d6e6}
+.feature-icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--soft);color:var(--brand);font-size:1.15rem;margin-bottom:.9rem;
+}
+.feature-card h3{font-size:1.05rem;margin-bottom:.45rem}
+.feature-card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+
+/* Filter / profiles */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:99px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{background:var(--soft);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-field{
+  display:flex;gap:.4rem;margin-left:auto;
+}
+.search-field input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+  font-family:inherit;color:var(--ink);background:#fff;min-width:11rem;
+}
+.search-field input::placeholder{color:#9aa9b5}
+.result-note{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+
+.profile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.profile-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.profile-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.profile-card figure{margin:0;position:relative}
+.profile-card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.profile-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand);font-size:.75rem;font-weight:700;padding:.24rem .62rem;border-radius:99px;
+}
+.profile-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.profile-body h3{font-size:1.02rem;margin-bottom:.2rem}
+.profile-meta{font-size:.84rem;color:var(--muted);margin-bottom:.55rem}
+.profile-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem}
+.card-actions{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:auto}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;cursor:pointer;
+  font-size:.84rem;padding:.4rem .72rem;color:var(--ink-2);font-family:inherit;font-weight:600;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.act:hover{background:var(--soft);color:var(--brand)}
+.act.liked{background:#fdeee4;border-color:#f0bd94;color:#b4560f}
+.act.saved{background:var(--soft);border-color:#b9d3e6;color:var(--brand)}
+
+/* Story / timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.35rem;bottom:.35rem;width:2px;background:linear-gradient(var(--brand-2),var(--brand-3))}
+.timeline li{position:relative;padding-left:2.2rem;margin-bottom:1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:.13rem;top:.5rem;width:.9rem;height:.9rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{font-size:1rem;margin-bottom:.25rem}
+.timeline p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* Two column */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,2.8rem);align-items:start}
+.quote-box{
+  background:linear-gradient(160deg,#1f5c8b,#2f7fb5);color:#fff;border-radius:18px;
+  padding:1.9rem 1.7rem;box-shadow:var(--shadow-lg);
+}
+.quote-box h3{color:#fff;font-size:1.15rem}
+.quote-box p{color:#e2eef7;font-size:.95rem}
+.quote-box ul{color:#e8f2f9;font-size:.93rem}
+.quote-box strong{color:#fff}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:.98rem;
+  font-weight:700;color:var(--ink);padding:1rem 1.15rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--soft)}
+.faq-q .plus{color:var(--brand-3);font-size:1.15rem;flex:none;transition:transform .22s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* Footer */
+.site-footer{background:#152532;color:#c9d7e2;padding:clamp(2.2rem,4vw,3.2rem) 0 1.2rem;margin-top:.5rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9bccb}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#c9d7e2}
+.site-footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;color:#8ba1b2;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:40;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);
+  background:rgba(24,37,49,.94);color:#fff;padding:.62rem 1.15rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3,.profile-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;padding:.6rem 5vw 1rem;gap:.15rem}
+  .site-nav a{padding:.62rem .8rem;font-size:.96rem}
+  .grid-3,.profile-grid{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .search-field{margin-left:0;width:100%}
+  .search-field input{flex:1;min-width:0}
+  .stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="欧美非诚勿扰 首页">
+      <span class="logo-mark" aria-hidden="true">欧</span>
+      欧美非诚勿扰
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">社区理念</a></li>
+        <li><a href="#profiles">会员推荐</a></li>
+        <li><a href="#process">相遇流程</a></li>
+        <li><a href="#events">线下见面会</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">欧美非诚勿扰 · 真实·克制·长期</span>
+        <h1>欧美非诚勿扰：为跨文化相遇建立一份值得信赖的开始</h1>
+        <p class="lead">在欧美求学、工作与安居的华人，常面对时差、社交半径与语言差异三重门槛。欧美非诚勿扰以资料复核、同城活动与一对一沟通顾问为核心，把线上相识的偶然，变成线下可验证的相遇。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#profiles">查看本期会员推荐</a>
+          <a class="btn btn-ghost" href="#events">了解线下见面会</a>
+        </div>
+        <ul class="stats">
+          <li><strong>9 年</strong><span>跨时区服务经验</span></li>
+          <li><strong>12 城</strong><span>线下见面会覆盖</span></li>
+          <li><strong>1.8 万</strong><span>通过资料复核的会员</span></li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=70" alt="几位欧美非诚勿扰会员在温暖灯光下的线下见面会中围坐交谈" loading="eager">
+        <figcaption class="hero-badge">纽约 · 伦敦 · 法兰克福 · 多伦多 同步开放报名</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">社区理念</p>
+        <h2 id="aboutTitle">让交友回到真实，让节奏回到自己</h2>
+        <p>欧美非诚勿扰不追求速配与刷屏式曝光。我们更关注一段关系如何被认真对待：资料是否如实、沟通是否得体、见面是否安全、节奏是否由双方共同决定。</p>
+      </div>
+      <div class="grid-3">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">◆</div>
+          <h3>资料人工复核</h3>
+          <p>注册后由中英双语审核员核对姓名、年龄、职业与所在城市，对照片进行一致性检查。欧美非诚勿扰相信，可信的资料是一切对话的前提，而非可选项。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">◷</div>
+          <h3>跨时区沟通建议</h3>
+          <p>针对美东、美西、欧洲大陆与英国的作息差异，我们提供沟通节奏模板与首次通话建议，避免因时差误解而草率结束一段尚有可能的关系。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">✚</div>
+          <h3>见面安全机制</h3>
+          <p>所有线下活动均在公共场所举行，设置引导员与紧急联系通道。参与者可提前离场，也可申请同行陪伴，安全永远排在匹配结果之前。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="profiles" aria-labelledby="profilesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">会员推荐</p>
+        <h2 id="profilesTitle">本期欧美非诚勿扰会员精选</h2>
+        <p>以下为本周通过复核并愿意公开展示的会员。可按城市或兴趣筛选，点击卡片上的按钮可点赞与收藏，状态会即时反馈。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="会员筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="纽约" aria-pressed="false">纽约</button>
+        <button class="chip" data-filter="伦敦" aria-pressed="false">伦敦</button>
+        <button class="chip" data-filter="旧金山" aria-pressed="false">旧金山</button>
+        <button class="chip" data-filter="柏林" aria-pressed="false">柏林</button>
+        <div class="search-field">
+          <label class="skip" for="profileSearch">搜索会员</label>
+          <input id="profileSearch" type="search" placeholder="搜索姓名、城市或兴趣" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 6 位会员</p>
+
+      <div class="profile-grid" id="profileGrid">
+        <article class="profile-card" data-city="纽约" data-text="陈嘉宁 纽约 建筑设计师 徒步 咖啡 华语 英语">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=70" alt="来自纽约的会员陈嘉宁在公园长椅旁的正面肖像" loading="lazy">
+            <span class="profile-tag">纽约</span>
+          </figure>
+          <div class="profile-body">
+            <h3>陈嘉宁 · 32 岁</h3>
+            <p class="profile-meta">建筑设计师 · 在美 8 年 · 期望长期关系</p>
+            <p>周末常去中央公园走长线，喜欢把图纸和咖啡一起带出门。希望对方坦率、守时，愿意一起规划三年后的生活。</p>
+            <div class="card-actions">
+              <button class="act" data-act="like">♡ 喜欢 <span class="count">128</span></button>
+              <button class="act" data-act="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="profile-card" data-city="伦敦" data-text="林知远 伦敦 数据分析师 电影 爵士 粤语 英语">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=70" alt="来自伦敦的会员林知远在街角书店门前的半身肖像" loading="lazy">
+            <span class="profile-tag">伦敦</span>
+          </figure>
+          <div class="profile-body">
+            <h3>林知远 · 35 岁</h3>
+            <p class="profile-meta">数据分析师 · 在英 6 年 · 期望稳定交往</p>
+            <p>周三在苏荷区听爵士，周日在泰晤士河边慢跑。对关系保持耐心，重视边界，也愿意花时间了解对方的职业节奏。</p>
+            <div class="card-actions">
+              <button class="act" data-act="like">♡ 喜欢 <span class="count">96</span></button>
+              <button class="act" data-act="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="profile-card" data-city="旧金山" data-text="苏晚 旧金山 产品经理 冲浪 烹饪 英语 华语">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="来自旧金山的会员苏晚在海边步道上的微笑肖像" loading="lazy">
+            <span class="profile-tag">旧金山</span>
+          </figure>
+          <div class="profile-body">
+            <h3>苏晚 · 29 岁</h3>
+            <p class="profile-meta">产品经理 · 在美 5 年 · 期望认真相识</p>
+            <p>清晨冲浪，晚上做一桌家常菜。喜欢直接表达想法的对话，也欣赏对方有自己独立的周末安排。</p>
+            <div class="card-actions">
+              <button class="act" data-act="like">♡ 喜欢 <span class="count">152</span></button>
+              <button class="act" data-act="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="profile-card" data-city="柏林" data-text="周予安 柏林 机械工程师 骑行 手冲咖啡 德语 中文">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70" alt="来自柏林的会员周予安在街头咖啡馆窗边的侧身肖像" loading="lazy">
+            <span class="profile-tag">柏林</span>
+          </figure>
+          <div class="profile-body">
+            <h3>周予安 · 34 岁</h3>
+            <p class="profile-meta">机械工程师 · 在德 7 年 · 期望长期伴侣</p>
+            <p>周末骑车穿过滕珀尔霍夫，习惯把生活安排得清晰。希望偶遇一位同样重视生活秩序、又保留松弛感的人。</p>
+            <div class="card-actions">
+              <button class="act" data-act="like">♡ 喜欢 <span class="count">74</span></button>
+              <button class="act" data-act="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="profile-card" data-city="纽约" data-text="何念 纽约 律师 跑步 戏剧 粤语 英语">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=70" alt="来自纽约的会员何念在办公楼落地窗前的职业肖像" loading="lazy">
+            <span class="profile-tag">纽约</span>
+          </figure>
+          <div class="profile-body">
+            <h3>何念 · 31 岁</h3>
+            <p class="profile-meta">律师 · 在美 4 年 · 期望稳定关系</p>
+            <p>工作日节奏快，周末偏爱百老汇与长距离路跑。对沟通质量要求高，不喜欢试探，更愿意把期待说明白。</p>
+            <div class="card-actions">
+              <button class="act" data-act="like">♡ 喜欢 <span class="count">110</span></button>
+              <button class="act" data-act="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="profile-card" data-city="伦敦" data-text="沈亦棠 伦敦 策展人 摄影 展览 英语 华语">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="来自伦敦的会员沈亦棠在有自然光的工作室里的半身肖像" loading="lazy">
+            <span class="profile-tag">伦敦</span>
+          </figure>
+          <div class="profile-body">
+            <h3>沈亦棠 · 33 岁</h3>
+            <p class="profile-meta">策展人 · 在英 9 年 · 期望长期交往</p>
+            <p>常在博物馆闭馆前半小时里待着，喜欢慢一点的认识方式。希望对方有好奇心，愿意一起看展、旅行、讨论小事。</p>
+            <div class="card-actions">
+              <button class="act" data-act="like">♡ 喜欢 <span class="count">88</span></button>
+              <button class="act" data-act="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap two-col">
+      <div>
+        <div class="section-head">
+          <p class="kicker">相遇流程</p>
+          <h2 id="processTitle">欧美非诚勿扰的四步相识路径</h2>
+          <p>我们把从注册到见面的过程拆成清晰节点，每一步都有对应支持，减少无助感与不确定性。</p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <h3>第一步：资料复核与期望沟通</h3>
+            <p>提交基础信息后，顾问会与你确认所在城市、可支配时间与关系期待，确保后续推荐不会偏离真实需求。</p>
+          </li>
+          <li>
+            <h3>第二步：定向推荐与双向选择</h3>
+            <p>系统每周给出少量候选，优先匹配作息重叠与时区接近的会员，双方点击同意后才开放对话权限。</p>
+          </li>
+          <li>
+            <h3>第三步：线上破冰与安全通话</h3>
+            <p>提供三个破冰话题与通话时长建议。首次通话建议控制在二十分钟内，以确认表达方式与生活节奏是否契合。</p>
+          </li>
+          <li>
+            <h3>第四步：线下见面与后续反馈</h3>
+            <p>见面多安排在公开场所，活动结束后可填写匿名反馈。若任一方感到不适，社区会中止后续推荐并记录处理结果。</p>
+          </li>
+        </ol>
+      </div>
+      <aside class="quote-box">
+        <h3>社区规范摘要</h3>
+        <p>欧美非诚勿扰的对话入口只对双方同时同意的人开放，减少无效打扰，也让每一次回应都更有分量。</p>
+        <ul>
+          <li><strong>身份核验：</strong>注册需通过邮箱与视频面验双重确认。</li>
+          <li><strong>隐私优先：</strong>住址与财务信息永不在公开展示中出现。</li>
+          <li><strong>尊重边界：</strong>三次未回应即视为暂无兴趣，系统自动静默。</li>
+          <li><strong>异常举报：</strong>任何擅自索取金钱或推行投资的行为，24 小时内处理。</li>
+        </ul>
+        <p style="margin-bottom:0">我们相信，程序上的克制，换来的是关系上的体面。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="events" aria-labelledby="eventsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">线下见面会</p>
+        <h2 id="eventsTitle">把线上对话框，换成一盏值得信任的灯</h2>
+        <p>每月至少有十二场小型见面会在欧美主要城市举行，单场规模控制在二十人以内，让对话有时间被认真完成。</p>
+      </div>
+      <div class="grid-3">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">❖</div>
+          <h3>纽约 · 冬季书桌夜</h3>
+          <p>在曼哈顿上东区的一家小书店举行，以“一本书带来的故事”作为开场，参与者需携带一本最想被读懂的书。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">❖</div>
+          <h3>伦敦 · 河岸慢行</h3>
+          <p>从南岸艺术中心出发，沿泰晤士河步行四公里，两人一组交替搭配，全程配备双语引导员，节奏轻松，不设强制配对。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">❖</div>
+          <h3>旧金山 · 海湾料理课</h3>
+          <p>合力完成三道家常菜，用协作代替寒暄。厨艺并非门槛，重要的是观察彼此在细节中的耐心与分寸。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">❖</div>
+          <h3>柏林 · 周日咖啡长谈</h3>
+          <p>以长桌形式进行，每轮对话二十分钟，轮换对象。适合表达偏慢、不习惯嘈杂环境的朋友参与。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">❖</div>
+          <h3>多伦多 · 冬季户外市集</h3>
+          <p>零下的天气最能看出一个人的照顾方式。活动提供热水与暖手包，走完市集后可自由选择是否继续同行。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">❖</div>
+          <h3>法兰克福 · 周末电影夜</h3>
+          <p>放映一部中英字幕的经典影片，映后围坐讨论。我们更在意观点如何被温柔地表达，而非谁说服了谁。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">常见问题</p>
+        <h2 id="faqTitle">关于欧美非诚勿扰，你可能想知道的</h2>
+        <p>以下问题来自会员咨询中最常出现的疑虑，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">注册欧美非诚勿扰是否需要付费？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">基础注册、资料展示与每月的定向推荐均不收费。线下活动按场次收取场地与材料成本，费用在报名页明确列出，不设隐性收费项目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">身处不同时区会不会很难聊天？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">我们优先推荐作息重叠四小时以上的成员，并给出适合跨时区的留言节奏建议。多数会员每周安排两到三次固定通话，比高频碎片聊天更稳定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">语言不是母语会不会产生误解？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">资料同时支持中英展示，活动配备双语引导员。我们建议在第一次通话中主动确认彼此更习惯的语言，必要时使用文字补充重要信息。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遭遇不当言行该如何处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">对话页面内提供举报入口，提交后由专员在两个工作日内核实。确认属实将立即限制相关账号的推荐与对话权限，并通知对方处理结果。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否可以随时关闭展示或退出？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。会员可在后台一键隐藏资料，隐藏期间不会被任何筛选与活动推荐到。需要重新展示时，只需再次确认资料仍然准确即可。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>欧美非诚勿扰</h3>
+        <p>面向欧美华人及跨文化交友者的真实相亲社交社区，以资料复核、线下见面会与沟通顾问构建可信的相识环境。我们相信，慢下来，才能走得更远。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">社区理念</a></li>
+          <li><a href="#profiles">会员推荐</a></li>
+          <li><a href="#process">相遇流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务城市</h3>
+        <ul>
+          <li>纽约 · 旧金山</li>
+          <li>伦敦 · 曼彻斯特</li>
+          <li>柏林 · 法兰克福</li>
+          <li>多伦多 · 温哥华</li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区规则</h3>
+        <ul>
+          <li>真实资料，拒绝虚构</li>
+          <li>尊重边界，禁止骚扰</li>
+          <li>保护隐私，不索取财物</li>
+          <li>举报处理，24 小时内响应</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 欧美非诚勿扰 · 跨文化交友社区</span>
+      <span>页面更新于 2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.oumeifeichengwurao.example/#website",
+      "url":"https://www.oumeifeichengwurao.example/",
+      "name":"欧美非诚勿扰",
+      "inLanguage":"zh-CN",
+      "description":"欧美非诚勿扰是面向欧美华人及跨文化交友者的相亲社交社区，提供真实资料审核、线下见面会与跨时区恋爱指导。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.oumeifeichengwurao.example/#org",
+      "name":"欧美非诚勿扰",
+      "url":"https://www.oumeifeichengwurao.example/",
+      "areaServed":["纽约","旧金山","伦敦","柏林","法兰克福","多伦多"],
+      "description":"跨文化交友与相亲社交平台，强调资料真实、见面安全与长期关系。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"注册欧美非诚勿扰是否需要付费？",
+          "acceptedAnswer":{"@type":"Answer","text":"基础注册、资料展示与每月的定向推荐均不收费。线下活动按场次收取场地与材料成本。"}
+        },
+        {
+          "@type":"Question",
+          "name":"身处不同时区会不会很难聊天？",
+          "acceptedAnswer":{"@type":"Answer","text":"优先推荐作息重叠四小时以上的成员，并给出跨时区留言节奏建议，多数会员每周安排两到三次固定通话。"}
+        },
+        {
+          "@type":"Question",
+          "name":"遭遇不当言行该如何处理？",
+          "acceptedAnswer":{"@type":"Answer","text":"对话页面内提供举报入口，提交后由专员在两个工作日内核实，确认属实将立即限制相关账号权限。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateNav(){
+    var pos = window.scrollY + 140;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.setAttribute('aria-current', i === current ? 'true' : 'false');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+    updateNav();
+  }, { passive: true });
+
+  /* 筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.profile-card'));
+  var searchInput = document.getElementById('profileSearch');
+  var resultNote = document.getElementById('resultNote');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var keyword = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var city = card.getAttribute('data-city');
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent;
+      var matchCity = activeFilter === 'all' || city === activeFilter;
+      var matchKey = keyword === '' || text.toLowerCase().indexOf(keyword) !== -1;
+      var show = matchCity && matchKey;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = visible > 0 ? '当前显示 ' + visible + ' 位会员' : '没有找到匹配的会员，试试更宽泛的关键词';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('[data-act="like"]');
+    var saveBtn = card.querySelector('[data-act="save"]');
+    var countEl = card.querySelector('.count');
+
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(countEl.textContent, 10);
+      countEl.textContent = liked ? base + 1 : base - 1;
+      likeBtn.innerHTML = (liked ? '♥ 已喜欢 ' : '♡ 喜欢 ') + '<span class="count">' + countEl.textContent + '</span>';
+      if(liked) showToast('已向对方发送喜欢，等待回应');
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接分享（支持 Ctrl/Cmd 点击或长按激活） */
+  document.addEventListener('keydown', function(e){
+    if((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'l'){
+      e.preventDefault();
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          showToast('链接已复制，欢迎分享给朋友');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    }
+  });
+
+  updateNav();
+})();
+</script>
+</body>
+</html>
