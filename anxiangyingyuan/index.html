@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗香影院_沉浸式观影体验_私人影院加盟</title>
+<meta name="description" content="暗香影院是专注沉浸式观影体验的连锁私人影院品牌，提供私人影院包厢、企业包场定制、会员观影权益与门店加盟咨询，打造舒适私密的观影空间。">
+<meta name="keywords" content="暗香影院,私人影院,沉浸式观影,影院加盟,企业包场,私人影院包厢">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "暗香影院",
+  "url": "https://www.anxiangcinema.example",
+  "description": "暗香影院专注沉浸式观影体验，提供私人影院包厢、企业包场定制与会员观影权益。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN"
+  },
+  "sameAs": [
+    "https://www.anxiangcinema.example/about"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#5B3FD6;
+  --brand-dark:#3A2790;
+  --brand-light:#8A73F0;
+  --accent:#F2A83B;
+  --ink:#1E1B33;
+  --ink-soft:#4A4661;
+  --line:#DCD8EC;
+  --surface:#FFFFFF;
+  --surface-2:#F4F2FB;
+  --surface-3:#EAE6F8;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(45,32,110,.12);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--surface-2);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;
+}
+.skip:focus{left:0;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.7rem 0;
+  gap:1rem;
+}
+.logo{
+  font-size:1.4rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";
+  width:1.6rem;height:1.6rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;
+  background:var(--brand);
+  color:#fff;border:none;
+  border-radius:10px;
+  padding:.5rem .8rem;
+  font-size:1rem;cursor:pointer;
+}
+.nav-list{
+  display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;
+}
+.nav-list a{
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  padding:.25rem .1rem;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.nav-list a:hover,.nav-list a:focus{color:var(--brand);border-color:var(--brand);text-decoration:none;}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 80% 10%,rgba(242,168,59,.22),transparent 55%),
+    linear-gradient(135deg,#241A5A 0%,#4A2FA8 55%,#6C4BD8 100%);
+  color:#fff;
+  padding:4.2rem 0 3.6rem;
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:2.2rem;
+  align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4vw,2.9rem);
+  line-height:1.3;margin:0 0 1rem;
+  letter-spacing:.02em;
+}
+.hero p{color:#E6E0FA;font-size:1.05rem;margin:0 0 1.6rem;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;
+  font-weight:700;cursor:pointer;border:2px solid transparent;
+  transition:transform .2s,background .2s,color .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#2A1F00;}
+.btn-primary:hover{background:#FFBE5C;}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(15,8,48,.45);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  margin-top:2.4rem;
+}
+.hero-stat{
+  background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);
+  padding:.9rem;text-align:center;
+}
+.hero-stat strong{display:block;font-size:1.5rem;color:#FFD99A;}
+.hero-stat span{font-size:.85rem;color:#DCD3F8;}
+
+/* Sections */
+section{padding:3.4rem 0;}
+.section-title{
+  font-size:clamp(1.4rem,2.6vw,1.95rem);
+  margin:0 0 .5rem;color:var(--brand-dark);
+}
+.section-sub{color:var(--ink-soft);margin:0 0 2rem;max-width:52rem;}
+.card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.15rem;color:var(--brand-dark);}
+.card p{margin:0 0 .8rem;color:var(--ink-soft);font-size:.95rem;}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);
+  background:var(--surface);
+  color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;
+  cursor:pointer;font-size:.9rem;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{
+  flex:1 1 220px;min-width:180px;
+  padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.95rem;
+}
+.status-note{font-size:.88rem;color:var(--ink-soft);margin:0 0 1rem;}
+
+/* Grids */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+
+/* Feature list */
+.feature{
+  background:var(--surface);border-radius:var(--radius);
+  border:1px solid var(--line);padding:1.3rem;
+}
+.feature h3{margin:.4rem 0 .5rem;color:var(--brand-dark);font-size:1.08rem;}
+.feature p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+.dot{
+  width:2.4rem;height:2.4rem;border-radius:12px;
+  background:var(--surface-3);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--brand);font-weight:800;
+}
+
+/* Article / News */
+.news-item{
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;
+  display:flex;flex-direction:column;gap:.4rem;
+}
+.news-item time{font-size:.82rem;color:var(--brand);font-weight:700;}
+.news-item h3{margin:0;font-size:1.02rem;line-height:1.5;}
+.news-item p{margin:0;color:var(--ink-soft);font-size:.9rem;}
+.mini-actions{display:flex;gap:.6rem;margin-top:.6rem;flex-wrap:wrap;}
+.mini-btn{
+  background:var(--surface-3);border:none;color:var(--brand-dark);
+  padding:.3rem .75rem;border-radius:999px;font-size:.82rem;
+  cursor:pointer;font-weight:600;transition:background .2s,transform .2s;
+}
+.mini-btn:hover{background:var(--brand-light);color:#fff;transform:translateY(-1px);}
+.mini-btn.saved{background:var(--accent);color:#2A1F00;}
+
+/* FAQ */
+.faq-item{
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q .mark{color:var(--brand);font-size:1.2rem;line-height:1;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--ink-soft);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.1rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,var(--brand-light));
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem);}
+.cta p{color:#E4DCFB;margin:0 0 1.4rem;}
+
+/* Footer */
+.site-footer{
+  background:#1B1538;color:#C9C2E4;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.site-footer a{color:#C9C2E4;}
+.site-footer a:hover{color:var(--accent);}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.83rem;color:#9E96C4;text-align:center;
+}
+
+/* Back to top + toast */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:120;
+  width:3rem;height:3rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Media queries */
+@media (max-width:1024px){
+  .grid-3,.grid-4{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav-list{
+    display:none;flex-direction:column;
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem 6%;gap:.6rem;box-shadow:var(--shadow);
+  }
+  .nav-list.show{display:flex;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .hero{padding:2.8rem 0 2.4rem;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;}
+  .btn{padding:.6rem 1.1rem;font-size:.92rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="暗香影院首页">暗香影院</a>
+    <nav aria-label="主导航">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#experience">观影体验</a></li>
+        <li><a href="#rooms">包厢类型</a></li>
+        <li><a href="#service">会员权益</a></li>
+        <li><a href="#news">影院资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">加盟咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>暗香影院：让每一次观影都成为沉浸式私密时光</h1>
+        <p>暗香影院专注于沉浸式观影体验的连锁私人影院品牌。我们以私密包厢、专业声学环境与灵活片源管理，为情侣、家庭、好友聚会与企业包场提供高品质观影空间，也为创业者提供成熟的私人影院加盟体系。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#rooms">查看包厢类型</a>
+          <a class="btn btn-ghost" href="#contact">加盟咨询</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>68+</strong><span>已服务城市</span></div>
+          <div class="hero-stat"><strong>240万</strong><span>年度观影人次</span></div>
+          <div class="hero-stat"><strong>4.9分</strong><span>会员综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="暗香影院私人影厅内景，柔和灯光与宽幅银幕营造沉浸式观影氛围" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">关于暗香影院</h2>
+      <p class="section-sub">暗香影院诞生于对电影的热爱与对空间的重新理解。我们相信，好的观影体验不仅是屏幕与音响，更是灯光、座椅、温度与陪伴感共同构成的整体氛围。</p>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>以私密为核心的观影空间</h3>
+            <p>暗香影院坚持一厅一主题、一厅一控音的设计思路。包厢式布局让观影者拥有独立空间，无需担心邻座干扰，适合希望安静欣赏影片、享受二人或多人陪伴时光的观众。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>专业声光配置</h3>
+            <p>我们为每个影厅配备经过调校的环绕声系统与低亮高对比画面方案，灯光可在开场前、正片与片尾三档状态间平滑切换，兼顾视觉效果与舒适度，避免长时间观影的视觉疲劳。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>标准化的运营体系</h3>
+            <p>从选址评估、影厅施工、片源管理到会员营销，暗香影院沉淀出一套可复制的运营标准，帮助合作门店在较短时间内进入稳定经营状态，也让城市观众无需远行即可体验品质观影。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title">沉浸式观影体验的五个细节</h2>
+      <p class="section-sub">暗香影院把体验拆解成可以执行的动作。以下五个细节，构成了我们认为值得坚持的私人影院标准。</p>
+      <div class="grid-4">
+        <article class="feature">
+          <div class="dot">01</div>
+          <h3>座椅与视线</h3>
+          <p>可调节沙发的靠背角度经过反复测试，保证不同身高观众都能获得舒适的视线仰角，软硬度兼顾长时间观影的支撑感。</p>
+        </article>
+        <article class="feature">
+          <div class="dot">02</div>
+          <h3>隔音与静谧</h3>
+          <p>影厅之间采用多层隔音结构，配合吸音处理，让对话与低频音效不会互相干扰，保证暗香影院包厢内的声音纯净度。</p>
+        </article>
+        <article class="feature">
+          <div class="dot">03</div>
+          <h3>空气与温度</h3>
+          <p>新风系统与独立温控让影厅在满座时依然保持清爽，避免密闭空间常见的闷热与异味，提升整体观影舒适度。</p>
+        </article>
+        <article class="feature">
+          <div class="dot">04</div>
+          <h3>灯光氛围</h3>
+          <p>开场前的中性暖光、正片时的低照度冷光与片尾的柔和渐亮，形成完整的情绪节奏，让观众自然进入影片情境。</p>
+        </article>
+        <article class="feature">
+          <div class="dot">05</div>
+          <h3>服务流程</h3>
+          <p>从预订、入厅到离场，暗香影院的服务流程强调不打扰：必要的信息提前确认，观影期间减少不必要的进出环节。</p>
+        </article>
+        <article class="feature">
+          <div class="dot">06</div>
+          <h3>片源与画质</h3>
+          <p>片源经过画质与音轨校验，保证与影厅设备匹配。我们也在持续优化片库的更新节奏，让会员有更多选择空间。</p>
+        </article>
+        <article class="feature">
+          <div class="dot">07</div>
+          <h3>空间设计</h3>
+          <p>暗香影院门店采用低饱和度的色彩体系，削弱不必要的视觉干扰，让注意力回到大银幕本身，强化沉浸式观影感受。</p>
+        </article>
+        <article class="feature">
+          <div class="dot">08</div>
+          <h3>清洁标准</h3>
+          <p>每场次结束后进行座套与台面清洁，重点部位每日消毒，配合可追溯的检查记录，让观众放心使用包厢设施。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rooms">
+    <div class="container">
+      <h2 class="section-title">暗香影院包厢类型</h2>
+      <p class="section-sub">不同人数与场景对空间的要求不同。暗香影院提供从双人包厢到团体包场的多种规格，可用下方筛选与搜索快速定位适合的私人影院包厢。</p>
+      <div class="filter-bar" role="search">
+        <label class="skip" for="roomSearch">搜索包厢</label>
+        <input class="search-box" id="roomSearch" type="search" placeholder="输入包厢名称或场景，如：情侣、家庭、企业" autocomplete="off">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="couple" type="button">情侣</button>
+        <button class="chip" data-filter="family" type="button">家庭</button>
+        <button class="chip" data-filter="biz" type="button">企业</button>
+      </div>
+      <p class="status-note" id="roomStatus" aria-live="polite">共 6 个包厢类型</p>
+      <div class="grid-3" id="roomGrid">
+        <article class="card" data-cat="couple" data-name="初遇双人包厢 情侣 私人影院">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=80" alt="暗香影院初遇双人包厢，双人沙发与小型银幕适合情侣观影" loading="lazy">
+          <div class="card-body">
+            <h3>初遇双人包厢</h3>
+            <p>面积紧凑、氛围温暖，适合两人独处。斜向沙发布局让视线自然聚焦银幕，是暗香影院最受欢迎的情侣观影选择。</p>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="family" data-name="拾光家庭包厢 亲子 家庭观影">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=700&q=80" alt="暗香影院拾光家庭包厢，宽敞座位区适合亲子家庭观影" loading="lazy">
+          <div class="card-body">
+            <h3>拾光家庭包厢</h3>
+            <p>可容纳四至六人，座位间距更宽，便于家庭观影时照顾孩子。柔和的侧向补光减少儿童长时间观影的眼睛负担。</p>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="biz" data-name="云厅企业包厢 包场 商务观影">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" alt="暗香影院云厅企业包厢，适合企业包场与商务观影的半正式空间" loading="lazy">
+          <div class="card-body">
+            <h3>云厅企业包厢</h3>
+            <p>面向企业包场与团队活动，支持影片自定义与开场前简短的团队环节，是暗香影院承接商务观影的常用空间。</p>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="couple" data-name="星河双人包厢 情侣 沉浸观影">
+          <img src="https://images.unsplash.com/photo-1507924538820-ede94a04019d?auto=format&fit=crop&w=700&q=80" alt="暗香影院星河双人包厢，星空灯饰与深色墙面构成沉浸观影环境" loading="lazy">
+          <div class="card-body">
+            <h3>星河双人包厢</h3>
+            <p>以深色星空要素装饰，配合可调地灯，适合在观影前留出片刻拍照与聊天时间，增强约会的仪式感。</p>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="family" data-name="暖语家庭包厢 亲子 聚会">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=80" alt="暗香影院暖语家庭包厢，可容纳多人聚会的观影座位排列" loading="lazy">
+          <div class="card-body">
+            <h3>暖语家庭包厢</h3>
+            <p>适合生日聚会与家庭小聚，提供可移动小桌板，方便放置饮品与零食，位与位之间留有自然交谈的距离。</p>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="biz" data-name="明堂团体包厢 企业 团体包场">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=80" alt="暗香影院明堂团体包厢，大银幕与整齐排布的座椅适合团体包场" loading="lazy">
+          <div class="card-body">
+            <h3>明堂团体包厢</h3>
+            <p>暗香影院大规格包厢，可容纳十人以上团体观影，支持整场次包场预订，适合团队建设与社群活动。</p>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="container">
+      <h2 class="section-title">会员与包场权益</h2>
+      <p class="section-sub">暗香影院的会员体系围绕“可预期的观影体验”设计，让频繁观影的观众以更稳定的方式使用私人影院服务。</p>
+      <div class="grid-2">
+        <article class="feature">
+          <div class="dot">A</div>
+          <h3>次卡与储值会员</h3>
+          <p>次数清晰的观影卡适合观影频率稳定的用户，储值会员则支持在暗香影院门店跨城市使用。会员可提前锁定热门时段，减少临时到店找不到合适包厢的情况。</p>
+        </article>
+        <article class="feature">
+          <div class="dot">B</div>
+          <h3>企业包场方案</h3>
+          <p>企业客户可按季度或年度采购包场权益，用于团建、客户答谢与新品发布等场景。暗香影院提供统一的排期对接与现场执行，减少企业行政协调成本。</p>
+        </article>
+        <article class="feature">
+          <div class="dot">C</div>
+          <h3>生日与纪念日定制</h3>
+          <p>会员可提前申请包厢氛围布置与入场时间安排，把观影与庆祝环节自然衔接。定制服务与包厢规格绑定，具体内容以门店实际承接为准。</p>
+        </article>
+        <article class="feature">
+          <div class="dot">D</div>
+          <h3>观影礼遇与积分</h3>
+          <p>每次观影累积积分，可用于兑换饮品、延长时长或包厢升级。积分规则在会员中心公开可查，让暗香影院的观影权益透明、可规划。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <h2 class="section-title">影院资讯与观影观察</h2>
+      <p class="section-sub">来自暗香影院门店运营与会员反馈的观察记录，帮助观众更好地安排私人影院体验。</p>
+      <div class="grid-2">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>暗香影院冬季观影小贴士：包厢时长怎么选</h3>
+          <p>冬季观影人数增加，提前确认影片时长与包厢使用时限能减少等待。观影前十分钟到场可选择更舒适的座位角度，暗香影院建议双人场次预留两小时以上。</p>
+          <div class="mini-actions">
+            <button class="mini-btn like-btn" type="button" data-count="128">赞 <span>128</span></button>
+            <button class="mini-btn copy-btn" type="button" data-link="https://www.anxiangcinema.example/news/winter">复制链接</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>企业包场指南：如何用一场观影完成团队沟通</h3>
+          <p>企业包场不需要复杂的议程，一场影片加上简短的开场交流即可形成共同话题。暗香影院建议把包场安排在团建结束后，让团队在放松状态中自然交流。</p>
+          <div class="mini-actions">
+            <button class="mini-btn like-btn" type="button" data-count="96">赞 <span>96</span></button>
+            <button class="mini-btn copy-btn" type="button" data-link="https://www.anxiangcinema.example/news/enterprise">复制链接</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>私人影院包厢选购前的三个问题</h3>
+          <p>选包厢时先确认人数与用途，再看座位布局是否满足观看角度，最后关注隔音与新风。暗香影院认为这三项比装饰风格更影响实际体验。</p>
+          <div class="mini-actions">
+            <button class="mini-btn like-btn" type="button" data-count="74">赞 <span>74</span></button>
+            <button class="mini-btn copy-btn" type="button" data-link="https://www.anxiangcinema.example/news/choose">复制链接</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026-11-09</time>
+          <h3>暗香影院会员日：固定时段预约更从容</h3>
+          <p>周末晚间是观影高峰，选择工作日晚间或周日下午通常更容易订到心仪包厢。会员可通过预约页面查看实时余位，合理安排出行时间。</p>
+          <div class="mini-actions">
+            <button class="mini-btn like-btn" type="button" data-count="63">赞 <span>63</span></button>
+            <button class="mini-btn copy-btn" type="button" data-link="https://www.anxiangcinema.example/news/memberday">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <h2 class="section-title">常见问题</h2>
+      <p class="section-sub">关于暗香影院预订、包厢与加盟的常见疑问，点击标题即可展开查看。</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">暗香影院的包厢需要提前多久预订？<span class="mark">+</span></button>
+          <div class="faq-a"><p>工作日建议提前一天预订，周末与节假日建议提前两到三天。热门时段与团体包场建议更早联系门店确认排期，会员可通过预约页面查看实时余位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">双人包厢与家庭包厢的主要区别是什么？<span class="mark">+</span></button>
+          <div class="faq-a"><p>双人包厢更强调私密与紧凑氛围，适合情侣约会；家庭包厢座位更宽、可容纳更多人，侧向补光与空间动线更适合带孩子或多代同行的家庭观影。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">企业包场可以自定义开场内容吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>可以。暗香影院支持在正片播放前安排简短的企业环节，包括开场致辞、团队短片等，需要在实际预订时提供内容时长与播放格式，以便门店提前测试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">加盟暗香影院需要什么样的场地条件？<span class="mark">+</span></button>
+          <div class="faq-a"><p>一般要求具备稳定的商业用电、独立的门厅与排烟条件，楼层结构与层高满足影厅隔音与设备安装需求。暗香影院会在初步沟通后提供选址评估清单，协助判断场地可行性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员权益可以跨门店使用吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>储值会员支持在已开通的城市门店使用，次卡权益以购买门店为准。具体适用范围可在会员中心查看，暗香影院的权益说明保持公开透明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>与暗香影院一起，把观影体验带到更多城市</h2>
+        <p>无论是城市合作、门店加盟还是企业包场咨询，欢迎留下您的需求，暗香影院团队会在一个工作日内与您联系。</p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn-primary" href="#top">预约看场</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>暗香影院</h4>
+      <p style="font-size:.9rem;margin:0">暗香影院专注沉浸式观影体验，提供私人影院包厢、企业包场定制、会员观影权益与品牌加盟咨询，让每一次观影都成为值得记住的私密时光。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#experience">观影体验</a></li>
+        <li><a href="#rooms">包厢类型</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>服务说明</h4>
+      <ul>
+        <li>私人影院包厢预约</li>
+        <li>企业包场方案定制</li>
+        <li>会员观影权益咨询</li>
+        <li>私人影院加盟合作</li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© 2026 暗香影院 版权所有 · 沉浸式观影 · 私人影院</p>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function () {
+    var open = navList.classList.toggle('show');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      navList.classList.remove('show');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('roomSearch');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#roomGrid .card');
+  var statusNote = document.getElementById('roomStatus');
+  var activeFilter = 'all';
+
+  function applyFilter() {
+    var kw = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function (card) {
+      var cat = card.getAttribute('data-cat');
+      var name = card.getAttribute('data-name').toLowerCase();
+      var matchCat = activeFilter === 'all' || cat === activeFilter;
+      var matchKw = kw === '' || name.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if (show) count++;
+    });
+    statusNote.textContent = '共 ' + count + ' 个包厢类型' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    if (count === 0) statusNote.textContent = '没有匹配的包厢，请尝试其他关键词或切换标签。';
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 收藏切换 */
+  document.querySelectorAll('.save-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，可在会员中心查看' : '已取消收藏');
+    });
+  });
+
+  /* 点赞计数 */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.dataset.liked === '1';
+      if (liked) {
+        btn.dataset.liked = '0';
+        span.textContent = base;
+      } else {
+        btn.dataset.liked = '1';
+        span.textContent = base + 1;
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var link = btn.getAttribute('data-link');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(link).then(function () {
+          showToast('链接已复制到剪贴板');
+        }).catch(function () {
+          showToast('复制失败，请手动复制链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制链接');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      q.querySelector('.mark').textContent = isOpen ? '−' : '+';
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.share) {
+      navigator.share({ title: '暗香影院', text: '沉浸式观影体验，私人影院包厢', url: url }).catch(function () {});
+    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('页面链接已复制，可粘贴分享给好友');
+      });
+    } else {
+      showToast('请复制浏览器地址栏链接进行分享');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 400) {
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  });
+  backTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
